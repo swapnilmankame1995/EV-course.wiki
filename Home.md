@@ -1,1 +1,1 @@
-Welcome to the EV-course wiki!
+Welcome to EV 101 by pupil first
