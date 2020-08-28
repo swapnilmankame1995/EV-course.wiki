@@ -1,5 +1,3 @@
-Welcome to EV 101 by Pupilfirst
-
 **Electric vehicle foundations 101**
 
 *TG = Target Group
