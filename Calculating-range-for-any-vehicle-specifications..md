@@ -126,5 +126,6 @@ and if we had 288 volt pack of 100ah batteries we could have potentially  386 HP
 figure about 85% efficient)  
 Only one problem, that much electrical power put into the motor could easily destroy it rather quickly!  The common "in the field"
 estimate of KW power a 9" motor can handle (for short periods) is 100 KW.  So using the above formulas, 144 volt system should be
-limited to about 700 amps and the 288 volt system to 350 amps. Still, 135 hp is pretty good for a small car.  NOTE: use high power levels
-at your own risk for motor damage.
+limited to about 700 amps and the 288 volt system to 350 amps. Still, 135 hp is pretty good for a small car.  
+
+NOTE: use high power levels at your own risk for motor damage.
