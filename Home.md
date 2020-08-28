@@ -1,24 +1,22 @@
 **Electric vehicle foundations 101**
 
-*TG = Target Group
-
 **Introduction**
 * [Introduction](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
 * [Job opportunities](https://github.com/swapnilmankame1995/EV-course/wiki/Job-Outlook)
 
-**TG 1: Electric vehicle foundations**
+**Target Group 1: Electric vehicle foundations**
 * [A bit of History](https://github.com/swapnilmankame1995/EV-course/wiki/A-bit-of-History!)
 * [Why studying about electric vehicles is important.](https://github.com/swapnilmankame1995/EV-course/wiki/Why-studying-about-electric-vehicles-is-important.)
 * [The basic differences between ICE vehicles and EVs](https://github.com/swapnilmankame1995/EV-course/wiki/The-basic-differences-between-ICE-vehicles-and-EVs)
 
-**TG 2: Fundamentals, Understand the Basics of an electric vehicle**
+**Target Group 2: Fundamentals, Understand the Basics of an electric vehicle**
 * Let's understand what makes up an electric vehicle (Identifying core and secondary parts)
 * Types of power-sources in electric vehicles
 * [Different types of motors used in Electric vehicles & how they work{Quiz}](https://github.com/swapnilmankame1995/EV-course/wiki/Different-types-of-motors-used-in-Electric-Vehicles)
 * How do Li-ion batteries work
 * What is a Battery management system, and why is it needed?
 
-**TG 3: Mathematically Modelling an electric vehicle**
+**Target Group 3: Mathematically Modelling an electric vehicle**
 * [First, Selecting the target specification for the car.](https://github.com/swapnilmankame1995/EV-course/wiki/First,-Selecting-the-target-specification-for-the-car.)
 * [Second, Fixing Target specs and Calculating Traction force.{Quiz}](https://github.com/swapnilmankame1995/EV-course/wiki/Second,-Finalizing-target-Specifications..)
 * Third, Calculating Energy consumption{Software simulation in Scilab and Xcos}
