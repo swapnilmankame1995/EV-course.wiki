@@ -18,7 +18,7 @@ Seeing such a vast market that India provides for the automotive industry and it
 
 New technology(from conventional fuel-dependent vehicles to electric vehicles ) and new market bring new job opportunities with them. Same is the case with electric vehicles. Electric vehicles will create new areas to work upon which are not common now but will be heavily required in coming future.
 
-**Some of the jobs that will be available for automobile engineers related to electric vehicles in future will be:**
+**Some of the jobs that will be available for engineers related to electric vehicles in future will be:**
 
 ### Jobs related to battery segments
 
