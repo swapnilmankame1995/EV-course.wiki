@@ -20,6 +20,7 @@
 
 **TG 3: Mathematically Modelling an electric vehicle**
 * [First, Selecting the target specification for the car.](https://github.com/swapnilmankame1995/EV-course/wiki/First,-Selecting-the-target-specification-for-the-car.)
+* [Second, Fixing Target specs and Calculating Traction force.](https://github.com/swapnilmankame1995/EV-course/wiki/Second,-Finalizing-target-Specifications..)
 * [How to calculate required motor power for a specific vehicle.](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
 * [Basic battery calculations and battery arrangements.](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
 * [Calculating range for any vehicle specifications.](https://github.com/swapnilmankame1995/EV-course/wiki/Calculating-range-for-any-vehicle-specifications.)
