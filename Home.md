@@ -28,3 +28,5 @@
 
 
 **Milestone Target**
+Building your own Electric vehicle conversion from scratch
+- Apply everything that you have learned in the previous targets and calculate the required specifications necessary to build an ICE equivalent electric vehicle.  
