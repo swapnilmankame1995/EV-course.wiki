@@ -15,7 +15,7 @@
 **TG 2: Fundamentals, Understand the Basics of an electric vehicle**
 * [Let's understand what makes up an electric vehicle (Identifying core and secondary parts)](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
 * [Types of power-sources in electric vehicles](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
-* [Different types of motors used in EVs and their respective advantages](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
+* [Different types of motors used in Electric vehicles](https://github.com/swapnilmankame1995/EV-course/wiki/Different-types-of-motors-used-in-Electric-Vehicles)
 * [What is a Battery management system, and why is it needed?](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
 
 **TG 3: Technicals, Learn how to do the basic Calculations for EVs**
