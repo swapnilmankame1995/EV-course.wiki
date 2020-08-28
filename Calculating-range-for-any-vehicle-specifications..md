@@ -102,3 +102,29 @@ Therefore! the Watt-hour/Km usage is :  **144 x (90 Amps / 80kmph) = 162 Wh/Km**
 **Usable pack / Wh per km = total distance**
 
 >**6336 wh / 162Wh/Km = 39.11 kilometers at 80Kph**
+
+### Some things to remember:
+A 5%  grade requires twice the power that is needed on level roads.
+- Poor aerodynamics will use more energy
+- Poor wheel alignment, low tire pressure, other mechanical drags will use more power
+- Weight is very important-the lighter the less energy needed to move the vehicle  
+- TEMPERATURE- battery temperature below 50 degrees will diminish the range of the vehicle. Generally, lead-acid batteries will lose 30%
+of their useful ah at 30* F,  and LifePO4 about 15-20%
+
+#### Driving on hills
+Higher voltage comes in handy when going up hills- a long drawn out hill (remember a 5% grade doubles power needed)  can easily
+demand more than 3C for longer than the recommended time  from our 100 ah batteries-putting them in an area that may reduce their
+lifespan and create heat in the cell.
+If the vehicle is to be used in mountainous areas or for high-performance use, larger ah batteries are needed because of this C factor. A side benefit, of course, would be longer range- but a costlier pack.
+
+#### Performance
+Now we get to the fun part, calculating HP
+V x A = watts,    and  watts/746 = HP      so  V x A / 746 = HP
+            
+If we had a 144 volt pack of 200ah batteries, and a 1000 amp controller, using the above formula we could have  193 HP, (at a 5C draw)  
+and if we had 288 volt pack of 100ah batteries we could have potentially  386 HP! (these are calculated without efficiency included,
+figure about 85% efficient)  
+Only one problem, that much electrical power put into the motor could easily destroy it rather quickly!  The common "in the field"
+estimate of KW power a 9" motor can handle (for short periods) is 100 KW.  So using the above formulas, 144 volt system should be
+limited to about 700 amps and the 288 volt system to 350 amps. Still, 135 hp is pretty good for a small car.  NOTE: use high power levels
+at your own risk for motor damage.
