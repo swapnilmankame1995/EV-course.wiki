@@ -22,8 +22,9 @@
 * [First, Selecting the target specification for the car.](https://github.com/swapnilmankame1995/EV-course/wiki/First,-Selecting-the-target-specification-for-the-car.)
 * [Second, Fixing Target specs and Calculating Traction force.{Quiz}](https://github.com/swapnilmankame1995/EV-course/wiki/Second,-Finalizing-target-Specifications..)
 * Third, Calculating Energy consumption{Software simulation in Scilab and Xcos}
-* How to calculate required motor power for a specific vehicle.
-* Basic battery calculations and battery arrangements.
-* [Calculating range for any vehicle specifications.](https://github.com/swapnilmankame1995/EV-course/wiki/Calculating-range-for-any-vehicle-specifications.)
+* Fourth, Calculating and finalising Motor specs.
+* [Fifth, Calculating vehicle range ](https://github.com/swapnilmankame1995/EV-course/wiki/Calculating-range-for-any-vehicle-specifications.)
+* Sixth, Basic battery calculations and battery arrangements.
+
 
 **Milestone Target**
