@@ -1,4 +1,6 @@
-TG = Target Group
+**Electric vehicle foundations 101**
+
+*TG = Target Group
 
 **Introduction**
 * [Introduction](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
@@ -22,3 +24,5 @@ TG = Target Group
 * [How do Li-ion batteries work](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
 * [Basic battery calculations and battery arrangements.](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
 * [Calculating range for any vehicle specifications.](https://github.com/swapnilmankame1995/EV-course/wiki/Calculating-range-for-any-vehicle-specifications.)
+
+**[Milestone Target](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)**
