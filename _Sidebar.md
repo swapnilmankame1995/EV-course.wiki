@@ -12,17 +12,18 @@
 * [The basic differences between ICE vehicles and EVs](https://github.com/swapnilmankame1995/EV-course/wiki/The-basic-differences-between-ICE-vehicles-and-EVs)
 
 **TG 2: Fundamentals, Understand the Basics of an electric vehicle**
-* [Let's understand what makes up an electric vehicle (Identifying core and secondary parts)](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
-* [Types of power-sources in electric vehicles](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
-* [Different types of motors used in Electric vehicles & how they work](https://github.com/swapnilmankame1995/EV-course/wiki/Different-types-of-motors-used-in-Electric-Vehicles)
-* [How do Li-ion batteries work](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
-* [What is a Battery management system, and why is it needed?](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
+* Let's understand what makes up an electric vehicle (Identifying core and secondary parts)
+* Types of power-sources in electric vehicles
+* [Different types of motors used in Electric vehicles & how they work{Quiz}](https://github.com/swapnilmankame1995/EV-course/wiki/Different-types-of-motors-used-in-Electric-Vehicles)
+* How do Li-ion batteries work
+* What is a Battery management system, and why is it needed?
 
 **TG 3: Mathematically Modelling an electric vehicle**
 * [First, Selecting the target specification for the car.](https://github.com/swapnilmankame1995/EV-course/wiki/First,-Selecting-the-target-specification-for-the-car.)
-* [Second, Fixing Target specs and Calculating Traction force.](https://github.com/swapnilmankame1995/EV-course/wiki/Second,-Finalizing-target-Specifications..)
-* [How to calculate required motor power for a specific vehicle.](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
-* [Basic battery calculations and battery arrangements.](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
+* [Second, Fixing Target specs and Calculating Traction force.{Quiz}](https://github.com/swapnilmankame1995/EV-course/wiki/Second,-Finalizing-target-Specifications..)
+* Third, Calculating Energy consumption{Software simulation in Scilab and Xcos}
+* How to calculate required motor power for a specific vehicle.
+* Basic battery calculations and battery arrangements.
 * [Calculating range for any vehicle specifications.](https://github.com/swapnilmankame1995/EV-course/wiki/Calculating-range-for-any-vehicle-specifications.)
 
-**[Milestone Target](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)**
+**Milestone Target**
