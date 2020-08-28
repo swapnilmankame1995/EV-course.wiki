@@ -4,7 +4,7 @@
 
 **Introduction**
 * [Introduction](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
-* [Job opportunities](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
+* [Job opportunities](https://github.com/swapnilmankame1995/EV-course/wiki/Job-Outlook)
 
 **TG 1: Electric vehicle foundations**
 * [A bit of History](https://github.com/swapnilmankame1995/EV-course/wiki/A-bit-of-History!)
