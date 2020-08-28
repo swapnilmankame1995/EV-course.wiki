@@ -10,7 +10,7 @@
 * [A bit of History](https://github.com/swapnilmankame1995/EV-course/wiki/A-bit-of-History!)
 * [Why are electric vehicles important](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
 * [The basic differences between ICE vehicles and EVs](https://github.com/swapnilmankame1995/EV-course/wiki/The-basic-differences-between-ICE-vehicles-and-EVs)
-* [Lets see if Electric cars are actually good for the environment](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
+* [Let's see if Electric cars are actually good for the environment](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
 
 **TG 2: Fundamentals, Understand the Basics of an electric vehicle**
 * [Let's understand what makes up an electric vehicle (Identifying core and secondary parts)](https://github.com/swapnilmankame1995/EV-course/wiki/Introduction)
