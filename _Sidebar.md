@@ -16,7 +16,7 @@
 * [Identifying core and secondary parts of an electric vehicle.](https://github.com/swapnilmankame1995/EV-course/wiki/Identifying-core-and-secondary-parts-of-an-electric-vehicle.)
 * Types of power-sources in electric vehicles
 * [Different types of motors used in Electric vehicles & how they work{Quiz}](https://github.com/swapnilmankame1995/EV-course/wiki/Different-types-of-motors-used-in-Electric-Vehicles)
-* How do Li-ion batteries work
+* [How do Li-ion batteries in BEVs work](https://github.com/swapnilmankame1995/EV-course/wiki/How-do-Li-ion-batteries-in-BEVs-work)
 * What is a Battery management system, and why is it needed?
 
 **TG 3: Mathematically Modelling an electric vehicle**
