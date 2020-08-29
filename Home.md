@@ -11,7 +11,7 @@
 
 **Target Group 2: Fundamentals, Understand the Basics of an electric vehicle**
 * [Types of Electric Vehicles and their power sources](https://github.com/swapnilmankame1995/EV-course/wiki/Types-of-Electric-Vehicles-and-their-power-sources)
-* [Identifying core and secondary parts of an electric vehicle.](https://github.com/swapnilmankame1995/EV-course/wiki/Identifying-core-and-secondary-parts-of-an-electric-vehicle.)
+* [Identifying core and secondary parts of a battery electric vehicle.](https://github.com/swapnilmankame1995/EV-course/wiki/Identifying-core-and-secondary-parts-of-an-electric-vehicle.)
 * [Different types of motors used in Electric vehicles & how they work{Quiz}](https://github.com/swapnilmankame1995/EV-course/wiki/Different-types-of-motors-used-in-Electric-Vehicles)
 * [How do Li-ion batteries in BEVs work](https://github.com/swapnilmankame1995/EV-course/wiki/How-do-Li-ion-batteries-in-BEVs-work)
 * What is a Battery management system, and why is it needed?
