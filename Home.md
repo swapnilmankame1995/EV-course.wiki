@@ -10,7 +10,7 @@
 * [The basic differences between ICE vehicles and EVs](https://github.com/swapnilmankame1995/EV-course/wiki/The-basic-differences-between-ICE-vehicles-and-EVs)
 
 **Target Group 2: Fundamentals, Understand the Basics of an electric vehicle**
-* Let's understand what makes up an electric vehicle (Identifying core and secondary parts)
+*[Identifying core and secondary parts of an electric vehicle.](https://github.com/swapnilmankame1995/EV-course/wiki/Identifying-core-and-secondary-parts-of-an-electric-vehicle.)
 * Types of power-sources in electric vehicles
 * [Different types of motors used in Electric vehicles & how they work{Quiz}](https://github.com/swapnilmankame1995/EV-course/wiki/Different-types-of-motors-used-in-Electric-Vehicles)
 * How do Li-ion batteries work
