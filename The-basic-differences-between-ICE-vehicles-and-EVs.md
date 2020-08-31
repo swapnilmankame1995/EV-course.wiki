@@ -1,6 +1,19 @@
 Pure electric vehicles, also called battery electric vehicles (BEV), are the long term solution for mobility. Compared with an internal combustion engine (ICE) powered vehicles, 
 
-Battery electric vehicles have a series of advantages compared to an internal combustion engine, which is summarised below.
+
+|        Characteristic       |          Internal combustion engine (ICE)          |                 Electric Machine (EM)                |
+|:---------------------------:|:--------------------------------------------------:|:----------------------------------------------------:|
+|    Number of moving parts   |                      Very high                     |                          Low                         |
+|         Reliability         |                      Moderate                      |                         High                         |
+|        Efficiency [%]       |                 Low (less than 45)                 |                  High (more than 90)                 |
+|        Bidirectional        | No (can not rotate and generate torque in reverse) | Yes (can rotate and generate torque also in reverse) |
+|     Energy recupperation    |                         No                         |                          Yes                         |
+|    Power density [kW/kg]    |   Low (e.g approx. 0.7 Chevrolet V8 Turbo Diesel)  |      High (e.g. approx. 1.4 Toyota Prius BLDC*)      |
+| Torque output at standstill |                         No                         |                          Yes                         |
+|      Noise, vibrations      |                      Moderate                      |                          Low                         |
+|    Exhaust gas pollutants   |               High (CO, HC, NOx, PM)               |                         None                         |
+
+Battery electric vehicles some more advantages compared to an internal combustion engine, which is summarised below.
 
 #### 1. Powertrain efficiency	
 
