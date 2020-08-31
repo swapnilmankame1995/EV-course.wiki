@@ -86,4 +86,21 @@ Permanent magnets are expensive. Permanent magnet (PM) rotors are also difficult
 - Lower power factor and can at best give a power factor of 85% (or 0.85).
 - Motion generates heat that can reduce the efficiency of the motor.
 
-**Now that you know some basics of both the motors! You will be selecting the best type of motor for an electric vehicle in the next Task**
+## Quiz
+
+1. Synchronous DC motors and BLDC motors are the same
+- True/false
+
+2.The speed of synchronous motor will ____ from no load to full load:
+- increase/remains the same/decreases?
+
+3. In synchronous motors the windings are provided with ___ power supply
+- AC or DC or Pulse Or no supply
+
+4. 3-Phase Induction Motor (Without an inverter) is a self-starting machine
+- True/false
+
+5. 3-Phase Induction Motor has the advantage of Low Cost, Less Maintenance and Rugged Construction:
+- True/false
+
+
