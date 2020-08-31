@@ -2,7 +2,7 @@
 
 Now that we have set up our environment, its time to move forward and start our simulation.
 
-But first we need to understand all the mathematical expressions that go into calculating the energy consumption of a vehicle! as we will be simulating with the help of these equations.
+But first we need to understand all the mathematical expressions that go into calculating the energy consumption in a vehicle! as we will be simulating it with the help of these equations.
 
 
 The method to calculate the energy consumption is pretty  straight forward The steps are as follows:
