@@ -14,7 +14,7 @@
 * [Identifying core and secondary parts of a battery electric vehicle.](https://github.com/swapnilmankame1995/EV-course/wiki/Identifying-core-and-secondary-parts-of-an-electric-vehicle.)
 * [Different types of motors used in Electric vehicles & how they work {Quiz}](https://github.com/swapnilmankame1995/EV-course/wiki/Different-types-of-motors-used-in-Electric-Vehicles)
 * [How do Li-ion batteries in BEVs work {Quiz}](https://github.com/swapnilmankame1995/EV-course/wiki/How-do-Li-ion-batteries-in-BEVs-work)
-[Mini-Milestone]
+* [Mini-Milestone](https://github.com/swapnilmankame1995/EV-course/wiki/Mini-Milestone)
 
 **Target Group 3: Mathematically Modelling an electric vehicle**
 * [Selecting the target specification for the car.](https://github.com/swapnilmankame1995/EV-course/wiki/Selecting-the-target-specification-for-the-car.)
