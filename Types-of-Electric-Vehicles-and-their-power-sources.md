@@ -1,3 +1,6 @@
+We now know what sets Electric vehicles apart from internal combustion engines! but there are different types within electric vehicles too! let's have a look!
+
+
 There are four main types of electric vehicles (EVs), classed by their energy source. **BEVs** or battery electric vehicles, **PHEVs** or plug-in hybrid electric vehicles, **HEVs** or hybrid electric vehicles and **FCEV **Hydrogen **F**uel**c**ell **Evs**. 
 
 ---
