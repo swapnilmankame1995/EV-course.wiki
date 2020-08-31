@@ -41,6 +41,7 @@ Another thing that we haven’t considered in the equation above is auxiliary po
 
 everything we have discussed above is regarding runtime estimation, the next step would be range estimation in kilometres. To get an accurate range estimation many things need to be considered. Some of these are the battery SOC, the voltage ranges of the cells in the battery pack, motor power draw, auxiliary load power draw, temperature, wheel diameter, power transfer efficiency, Speed,  Pack KWh rating, driving conditions, aerodynamics, vehicle weight, hills, temperature, driving styles and several other factors play into the range question.
 
+-----
 ### The basic formula for determining Range is: 
 
 ( KWh of pack / wh/km ) = Total Range or Distance
@@ -73,6 +74,7 @@ power in the Battery.
 
 Lead-acid batteries are generally cheaper to use than Li-ion, liFePO4 batteries
 
+----
 ### Now! lets calculate the range of a vehicle using Lead-acid batteries for simplicity sake!
 
 Considering the following parameters
@@ -101,14 +103,15 @@ Therefore! the Watt-hour/Km usage is :  **144 x (90 Amps / 80kmph) = 162 Wh/Km**
 
 **Usable pack / Wh per km = total distance**
 
->**6336 wh / 162Wh/Km = 39.11 kilometers at 80Kph**
+
+**6336 wh / 162Wh/Km = 39.11 kilometers at 80Kph**
 
 ### Some things to remember:
 A 5%  grade requires twice the power that is needed on level roads.
 - Poor aerodynamics will use more energy
 - Poor wheel alignment, low tire pressure, other mechanical drags will use more power
-- Weight is very important-the lighter the less energy needed to move the vehicle  
-- TEMPERATURE- battery temperature below 50 degrees will diminish the range of the vehicle. Generally, lead-acid batteries will lose 30%
+- Weight is very important - the lighter the less energy needed to move the vehicle  
+- TEMPERATURE - battery temperature below 50 degrees will diminish the range of the vehicle. Generally, lead-acid batteries will lose 30%
 of their useful ah at 30* F,  and LifePO4 about 15-20%
 
 #### Driving on hills
@@ -121,11 +124,12 @@ If the vehicle is to be used in mountainous areas or for high-performance use, l
 Now we get to the fun part, calculating HP
 V x A = watts,    and  watts/746 = HP      so  V x A / 746 = HP
             
-If we had a 144 volt pack of 200ah batteries, and a 1000 amp controller, using the above formula we could have  193 HP, (at a 5C draw)  
-and if we had 288 volt pack of 100ah batteries we could have potentially  386 HP! (these are calculated without efficiency included,
+If we had a 144 volt pack of 200ah batteries, and a 1000 amp controller, using the above formula we could have  193 HP, (at a 5C draw)   and if we had 288 volt pack of 100ah batteries we could have potentially  386 HP! (these are calculated without efficiency included,
 figure about 85% efficient)  
-Only one problem, that much electrical power put into the motor could easily destroy it rather quickly!  The common "in the field"
-estimate of KW power a 9" motor can handle (for short periods) is 100 KW.  So using the above formulas, 144 volt system should be
+
+Only one problem, that much electrical power put into the motor could easily destroy it rather quickly!  
+
+The common "in the field" estimate of KW power a 9" motor can handle (for short periods) is 100 KW.  So using the above formulas, 144 volt system should be
 limited to about 700 amps and the 288 volt system to 350 amps. Still, 135 hp is pretty good for a small car.  
 
-NOTE: use high power levels at your own risk for motor damage.
+**NOTE: use high power levels at your own risk for motor damage.**
