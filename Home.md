@@ -14,16 +14,16 @@
 * [Identifying core and secondary parts of a battery electric vehicle.](https://github.com/swapnilmankame1995/EV-course/wiki/Identifying-core-and-secondary-parts-of-an-electric-vehicle.)
 * [Different types of motors used in Electric vehicles & how they work {Quiz}](https://github.com/swapnilmankame1995/EV-course/wiki/Different-types-of-motors-used-in-Electric-Vehicles)
 * [How do Li-ion batteries in BEVs work {Quiz}](https://github.com/swapnilmankame1995/EV-course/wiki/How-do-Li-ion-batteries-in-BEVs-work)
-* What is a Battery management system, and why is it needed?
+[Mini-Milestone]
 
 **Target Group 3: Mathematically Modelling an electric vehicle**
-* [First, Selecting the target specification for the car.](https://github.com/swapnilmankame1995/EV-course/wiki/First,-Selecting-the-target-specification-for-the-car.)
-* [Second, Fixing Target specs and Calculating Traction force. {Quiz}](https://github.com/swapnilmankame1995/EV-course/wiki/Second,-Finalizing-target-Specifications..)
-* Third, Calculating Energy consumption{Software simulation in Scilab and Xcos}
-* Fourth, Calculating and finalising Motor specs.
-* [Fifth, Calculating vehicle range ](https://github.com/swapnilmankame1995/EV-course/wiki/Calculating-range-for-any-vehicle-specifications.)
-* Sixth, Basic battery calculations and battery arrangements.
+* [Selecting the target specification for the car.](https://github.com/swapnilmankame1995/EV-course/wiki/Selecting-the-target-specification-for-the-car.)
+* [Fixing Target specs and Calculating Traction force. {Quiz}](https://github.com/swapnilmankame1995/EV-course/wiki/Finalizing-target-Specifications..)
+* [Calculating Energy consumption{Software simulation in Scilab and Xcos} - Part 1](https://github.com/swapnilmankame1995/EV-course/wiki/Calculating-Energy-consumption%7BSoftware-simulation-in-Scilab-and-Xcos%7D---Part-1)
+* [Calculating Energy consumption{Software simulation in Scilab and Xcos} - Part 2](https://github.com/swapnilmankame1995/EV-course/wiki/Calculating-Energy-consumption%7BSoftware-simulation-in-Scilab-and-Xcos%7D---Part-2)
+* [Basic battery calculations and battery arrangements.](https://github.com/swapnilmankame1995/EV-course/wiki/Basic-battery-calculations-and-battery-arrangements.)
+* [(Bonus) Calculating vehicle range ](https://github.com/swapnilmankame1995/EV-course/wiki/Calculating-range-for-any-vehicle-specifications.)
 
 
-**Milestone Target**: Building your own Electric vehicle conversion from scratch
+[**Milestone Target**: Building your own Electric vehicle conversion from scratch](https://github.com/swapnilmankame1995/EV-course/wiki/Milestone)
 - Apply everything that you have learned in the previous targets and calculate the required specifications necessary to build an ICE equivalent electric vehicle.  
