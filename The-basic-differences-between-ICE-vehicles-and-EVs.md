@@ -1,4 +1,6 @@
-Pure electric vehicles, also called battery electric vehicles (BEV), are the long term solution for mobility. Compared with an internal combustion engine (ICE) powered vehicles, 
+Now that we have seen what makes studying electric vehicles important! let's see how they compare with Internal combustion engines! can they compete?
+
+Pure electric vehicles, also called battery electric vehicles (BEV), are proposed to be the long term solution for mobility. Compared with an internal combustion engine (ICE) powered vehicles, 
 
 
 |        Characteristic       |          Internal combustion engine (ICE)          |                 Electric Machine (EM)                |
@@ -13,7 +15,7 @@ Pure electric vehicles, also called battery electric vehicles (BEV), are the lon
 |      Noise, vibrations      |                      Moderate                      |                          Low                         |
 |    Exhaust gas pollutants   |               High (CO, HC, NOx, PM)               |                         None                         |
 
-Battery electric vehicles some more advantages compared to an internal combustion engine, which is summarised below.
+Battery electric vehicles have some more advantages compared to an internal combustion engine, Lets have a look at how they compare
 
 #### 1. Powertrain efficiency	
 
