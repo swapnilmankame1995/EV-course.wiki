@@ -25,5 +25,5 @@
 * [(Bonus) Calculating vehicle range ](https://github.com/swapnilmankame1995/EV-course/wiki/Calculating-range-for-any-vehicle-specifications.)
 
 
-[**Milestone Target**: Building your own Electric vehicle conversion from scratch](https://github.com/swapnilmankame1995/EV-course/wiki/Milestone)
-- Apply everything that you have learned in the previous targets and calculate the required specifications necessary to build an ICE equivalent electric vehicle.  
+**Milestone Target**: Building your own Electric vehicle conversion from scratch
+[- Apply everything that you have learned in the previous targets and calculate the required specifications necessary to build an ICE equivalent electric vehicle. ](https://github.com/swapnilmankame1995/EV-course/wiki/Milestone)
