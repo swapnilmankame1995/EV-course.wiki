@@ -12,7 +12,7 @@ The battery parameters have a significant influence on other components and attr
 
 Before we move on to selecting our battery, we need to calculate All the secondary appliances in a car that will require power as well,
 
-Because on top of the energy needed for propulsion **i.e Ep= 115 Wh/km calculated in the previous chapter,** the battery must supply the energy for the vehicle’s auxiliary devices Eaux [Wh/km], like 12 V electrical system, heating, cooling, etc. Also, we have to consider the efficiency of the powertrain ηp [-] during the conversion from electrical energy to mechanical energy.
+Because on top of the energy needed for propulsion **i.e Ep= 112.7 Wh/km calculated in the previous chapter,** the battery must supply the energy for the vehicle’s auxiliary devices Eaux [Wh/km], like 12 V electrical system, heating, cooling, etc. Also, we have to consider the efficiency of the powertrain ηp [-] during the conversion from electrical energy to mechanical energy.
 
 ![CodeCogsEqn (19).png](https://demo.pflms.com/markdown_attachments/1809/ZFN6zbtzgahEYD9rYWPOxw)*(1)*
 
@@ -26,12 +26,13 @@ Even if Wh/km is not really energy but factorised energy, since it’s divided p
 
 The direct current (DC) supplied by the battery is converted into alternated current (AC) by the inverter. This conversion is taking place with an associated loss. Also, the electric motor and driveline have some losses which we need to consider. For this exercise, we are going to use an average efficiency ηp of 0.9 from the battery to the wheel.
 
-**Replacing the values with **Ep = 115 and Eaux = 9.241** in (1) gives the average energy consumption**
+**Replacing the values with **Ep = 112.7 and Eaux = 9.241** in (1) gives the average energy consumption**
 
 
-![CodeCogsEqn.gif](https://demo.pflms.com/markdown_attachments/1833/v0P9QZX9--4Jx9eeRGIBaA)
 
-The battery pack will be designed for an average energy consumption of **136.66 Wh/km.**
+![CodeCogsEqn (1).gif](https://demo.pflms.com/markdown_attachments/1846/8ivZ-IdwmPoGsBtMNWLQkg)
+
+The battery pack will be designed for average energy consumption of **134.13 Wh/km.**
 
 
 ---
