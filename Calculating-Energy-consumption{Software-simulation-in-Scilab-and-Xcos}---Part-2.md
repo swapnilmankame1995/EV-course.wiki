@@ -2,7 +2,7 @@
 
 Now that we have set up our environment, its time to move forward and start our simulation.
 
-But first we need to understand all the mathematical expressions that go into calculating the energy consumption in a vehicle! as we will be simulating it with the help of these equations.
+But first we need to understand all the mathematical expressions that go into calculating the energy consumption of a vehicle! as we will be simulating with the help of these equations.
 
 
 The method to calculate the energy consumption is pretty  straight forward The steps are as follows:
@@ -173,7 +173,8 @@ Now that you know the how to open the editor! i request you to play around and B
 If you have any problems, make sure to ask
 
 
-![Range Estimation - xcos.jpeg](https://demo.pflms.com/markdown_attachments/1798/TMtPfjE4PzN9eZUoPI5KEg)
+
+![Range Estimation - Fixed.png](https://demo.pflms.com/markdown_attachments/1832/owZB7WiwvZo77pu7kCTgMA)
 
 >Here is a PDF tutorial Explaining how to get yourself familiar with Xcos - [Download Pdf](https://demo.pflms.com/markdown_attachments/1799/hZD5Ts_9vW009i5TZQ7zxg)
 >
@@ -200,6 +201,10 @@ We have already uploaded the speed profile in the previous chapter. basically up
 Since the sample time is 1 s, which means Δt = 1, the vehicle acceleration will be calculated as the difference between the current speed value and the previous speed value. In the WLTC driving cycle, the road slope is considered 0 rad, therefore will not have any influence on the energy consumption.
 
 Depending on the sign of the total power, we can distinguish between the acceleration and braking (deceleration) phases of the vehicle. The integration of the power, for a Δt = 1, gives the energy. The acceleration and braking energies are calculated separately and then summed up to give the total energy.
+
+#### From the Block diagram above
+
+By dividing the last calculated value of the total energy **(2675.79 Wh)** to the total length of the **WLTC drive cycle (23.266 km)**, we get the average energy consumption of the vehicle, **115.0 Wh/km.**
 
 ### Data post-processing
 Using a Scilab script we can plot the drive cycle simulation result. In this particular case we are going to plot only the acceleration, braking and total energy.
@@ -232,7 +237,7 @@ Build the Block-diagram and calculating the average Energy consumption
 
 1. Install Scilab.
 2. Build Xcos Block Diagram.
-3. Submit screenshot of results.
+3. Submit a screenshot of results.
 
 ## Tips:
 
