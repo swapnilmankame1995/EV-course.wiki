@@ -26,16 +26,16 @@ We are now going to summarise the high-level requirements of our electric vehicl
 
 ### Battery
 
-- **Nominal voltage [V]** : 400,
+- **Nominal voltage [V]** : 144,
 - **Chemistry** : Lithium-ion,
 
 ### Powertrain	
 
 - **Electric motor type** : Permanent magner/Synchronous (BLDC motor),
 - **VehicleRange [km]** : 250,
-- **Top speed [kph]** : 260,
+- **Top speed [kph]** : 152,
 - **Time 0-100 kph [s]** : 5.3,
-- **Kerb weight [kg]** : 1741,
+- **Kerb weight [kg]** : 1025,
 
 >The Above specs will also act as our final motor specs, all the battery calculation and energy consumption will be based on this.
 
