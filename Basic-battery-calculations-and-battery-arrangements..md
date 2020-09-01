@@ -81,7 +81,7 @@ The high voltage battery pack of Tesla Model S, which has:
 ## Objective
 Build a battery pack by arranging them in series or in parallel to get the Required Watt-hours to travel a distance of 150 Kilometers
 
-**Tip: the required watt-hours per kilometres as calculated is: 136.66 Wh/km**
+**Tip: the required watt-hours per kilometres as calculated is: 134.13 Wh/km**
 
 ## Rubric:
 
