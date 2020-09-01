@@ -210,7 +210,7 @@ plot(WLTC_vehBrkEgy_kWh.time, WLTC_vehBrkEgy_kWh.values,'b')
 xgrid()
 xlabel('Time [s]','FontSize',2)
 ylabel('Energy [kJ]','FontSize',2)
-title('x-engineer.org','FontSize',2)
+title('Pupilfirst','FontSize',2)
 legend('Total','Acceleration','Braking',2)
 ```
 
