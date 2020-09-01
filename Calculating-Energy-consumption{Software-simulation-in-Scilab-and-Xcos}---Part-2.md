@@ -2,7 +2,7 @@
 
 Now that we have set up our environment, its time to move forward and start our simulation.
 
-But first we need to understand all the mathematical expressions that go into calculating the energy consumption of a vehicle! as we will be simulating with the help of these equations.
+But first, we need to understand all the mathematical expressions that go into calculating the energy consumption of a vehicle! as we will be simulating with the help of these equations.
 
 
 The method to calculate the energy consumption is pretty  straight forward The steps are as follows:
@@ -174,7 +174,9 @@ If you have any problems, make sure to ask
 
 
 
-![Range Estimation - Fixed.png](https://demo.pflms.com/markdown_attachments/1832/owZB7WiwvZo77pu7kCTgMA)
+![Range Estimation - Fixed.png](https://demo.pflms.com/markdown_attachments/1845/PoC_ZkuZ9NiGgASRptWFAw)
+
+
 
 >Here is a PDF tutorial Explaining how to get yourself familiar with Xcos - [Download Pdf](https://demo.pflms.com/markdown_attachments/1799/hZD5Ts_9vW009i5TZQ7zxg)
 >
@@ -204,7 +206,7 @@ Depending on the sign of the total power, we can distinguish between the acceler
 
 #### From the Block diagram above
 
-By dividing the last calculated value of the total energy **(2675.79 Wh)** to the total length of the **WLTC drive cycle (23.266 km)**, we get the average energy consumption of the vehicle, **115.0 Wh/km.**
+By dividing the last calculated value of the total energy **(2622.67 Wh)** to the total length of the **WLTC drive cycle (23.266 km)**, we get the average energy consumption of the vehicle, **112.7 Wh/km.**
 
 ### Data post-processing
 Using a Scilab script we can plot the drive cycle simulation result. In this particular case we are going to plot only the acceleration, braking and total energy.
@@ -237,7 +239,7 @@ Build the Block-diagram and calculating the average Energy consumption
 
 1. Install Scilab.
 2. Build Xcos Block Diagram.
-3. Submit a screenshot of results.
+3. Submit screenshot of results.
 
 ## Tips:
 
@@ -245,5 +247,4 @@ Build the Block-diagram and calculating the average Energy consumption
 
 - Submit questions in the community forum if you are stuck.
 
-
->The average energy consumption over WLTC drive cycle is **115 Wh/km.** This value will be used to calculate the total energy required for the high voltage battery.
+>The average energy consumption over WLTC drive cycle is **112.7 Wh/km.** This value will be used to calculate the total energy required for the high voltage battery.
