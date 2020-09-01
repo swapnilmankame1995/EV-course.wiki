@@ -12,7 +12,7 @@ The battery parameters have a significant influence on other components and attr
 
 Before we move on to selecting our battery, we need to calculate All the secondary appliances in a car that will require power as well,
 
-Because on top of the energy needed for propulsion, the battery must supply the energy for the vehicle’s auxiliary devices Eaux [Wh/km], like 12 V electrical system, heating, cooling, etc. Also, we have to consider the efficiency of the powertrain ηp [-] during the conversion from electrical energy to mechanical energy.
+Because on top of the energy needed for propulsion **i.e Ep= 115 Wh/km calculated in the previous chapter,** the battery must supply the energy for the vehicle’s auxiliary devices Eaux [Wh/km], like 12 V electrical system, heating, cooling, etc. Also, we have to consider the efficiency of the powertrain ηp [-] during the conversion from electrical energy to mechanical energy.
 
 ![CodeCogsEqn (19).png](https://demo.pflms.com/markdown_attachments/1809/ZFN6zbtzgahEYD9rYWPOxw)*(1)*
 
@@ -22,11 +22,17 @@ The duration of the WLTC cycle is 1800 s (0.5 h), which gives energy of 215 Wh f
 
 If we divide it to the length of the WLTC driving cycle (23.266 km), we get an average energy consumption for the auxiliary loads E-aux of 9.241 Wh/km.
 
-Even if Wh/km is not really energy but factorised energy, since it’s dived per unit of distance (km), for simplicity, we are going to refer to it as average energy.
+Even if Wh/km is not really energy but factorised energy, since it’s divided per unit of distance (km), for simplicity, we are going to refer to it as average energy.
 
-The direct current (DC) supplied by the battery is converted into alternated current (AC) by the inverter. This conversion is taking place with an associated loss. Also, the electric motor and driveline have some losses which we need to consider. For this exercise we are going to use an average efficiency ηp of 0.9 from the battery to the wheel.
+The direct current (DC) supplied by the battery is converted into alternated current (AC) by the inverter. This conversion is taking place with an associated loss. Also, the electric motor and driveline have some losses which we need to consider. For this exercise, we are going to use an average efficiency ηp of 0.9 from the battery to the wheel.
 
-**Replacing the values in (1) gives the average energy consumption**
+**Replacing the values with **Ep = 115 and Eaux = 9.241** in (1) gives the average energy consumption**
+
+
+![CodeCogsEqn.gif](https://demo.pflms.com/markdown_attachments/1833/v0P9QZX9--4Jx9eeRGIBaA)
+
+The battery pack will be designed for an average energy consumption of **136.66 Wh/km.**
+
 
 ---
 ## We have already learned the basics of the working of Li-ion Batteries in Target group 2.
@@ -72,13 +78,15 @@ The high voltage battery pack of Tesla Model S, which has:
 # Submission
  
 ## Objective
-Build a battery pack by arranging them in series or in parallel to get the Required Watt-hours to complete the WLTC Cycle as calculated above through equation (1). 
+Build a battery pack by arranging them in series or in parallel to get the Required Watt-hours to travel a distance of 150 Kilometers
+
+**Tip: the required watt-hours per kilometres as calculated is: 136.66 Wh/km**
 
 ## Rubric:
 
 1. Select a Li-ion Battery type
-2. Select arrangements to get gain the required output to pass WLTC test.
-3. Assume a Fixed Battery output voltage of 144 volts
+2. Select arrangements to get gain the required output to travel 150km
+3. **Assume a Fixed Battery output voltage of 144 volts**
 4. Submit a Written spec sheet of the battery pack design with
 - Number of batteries in parallel
 - Number of Batteries in Series
