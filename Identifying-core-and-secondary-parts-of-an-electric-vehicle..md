@@ -1,4 +1,4 @@
-![](https://youtu.be/1CWqyJO4uqg)
+<iframe width="560" height="315" src="https://www.youtube.com/embed/1CWqyJO4uqg" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 Now that we know the different kinds of electric vehicles and all the different ways they can be powered! let's take a deeper look at what a Battery electric vehicle is made up of.
 
