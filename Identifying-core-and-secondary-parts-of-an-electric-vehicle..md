@@ -1,3 +1,5 @@
+![](https://youtu.be/1CWqyJO4uqg)
+
 Now that we know the different kinds of electric vehicles and all the different ways they can be powered! let's take a deeper look at what a Battery electric vehicle is made up of.
 
 **Battery Electric Vehicles (BEVs),** compared to classic internal combustion engine (ICE) vehicles, are fairly simple and easy to operate. The simplest powertrain architecture consists of a high voltage battery, an electric motor with a power electronics controller and a single-speed gearbox. BEVs are also called pure electric vehicles, in order to distinguish them from Hybrid Electric Vehicles (HEVs), which have a hybrid powertrain (internal combustion engine plus electric motor).
