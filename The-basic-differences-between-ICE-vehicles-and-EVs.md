@@ -2,6 +2,8 @@ Now that we have seen what makes studying electric vehicles important! let's see
 
 Pure electric vehicles, also called battery electric vehicles (BEV), are proposed to be the long term solution for mobility. Compared with an internal combustion engine (ICE) powered vehicles, 
 
+Lets compare the differences
+
 
 |        Characteristic       |          Internal combustion engine (ICE)          |                 Electric Machine (EM)                |
 |:---------------------------:|:--------------------------------------------------:|:----------------------------------------------------:|
