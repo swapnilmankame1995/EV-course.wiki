@@ -4,7 +4,7 @@ This course is set up to introduce you to Electric vehicles and give you a brief
 
 EV 101 focuses on the technology behind electric cars. You will explore the working principle of electric vehicles through video lectures, presentations and exercises, which are all illustrated with real-world case studies from projects that were implemented in this course, so sit tight.
 
-you will also be Designing an electric powertrain system for a well known Indian petrol car to convert it to an EV, we will be going step-by-step from the basics and by the end of this course, you will have the ability to design an electric powertrain system for any petrol/diesel car
+You will also be designing an electric powertrain system for a well known Indian petrol car to convert it to an EV, we will be going step-by-step from the basics and by the end of this course, you will have the ability to design an electric powertrain system for any petrol/diesel car
 
 Don't worry, you will learn to design a complete electric car from scratch and not just converting it, including the electronics and powertrain systems in the electric vehicle course 201, which comes after this
 
