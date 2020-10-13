@@ -1,7 +1,7 @@
 ![](https://www.filepicker.io/api/file/gpNNjKtxTNmRK0mXnrm2)
 
 ### Now that we know a bit of history about electric cars! let's understand why they are important, and why we need to develop more
-
+ 
 The coming decade is expected to be the decade of the fully electric car. With battery prices reportedly falling 73% since 2010, electric cars are expected to be as cheap as fuel-powered cars in the foreseeable future. 
 
 The International Energy Agency cites that by 2020 up to 20 million electric vehicles will be on the roads, a number that is expected to go up to 70 million by 2025. 
