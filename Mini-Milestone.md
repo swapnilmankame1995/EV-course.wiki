@@ -7,4 +7,4 @@ Rubrics
 
 - List all the different shapes Batteries come in and their chemistries.
 - Differentiate between shapes of battery cells and explain their advantages.
-- What kind of cell chemistries are suitable for automobiles?
+- What kind of cell chemistries are suitable for automobiles and why?
