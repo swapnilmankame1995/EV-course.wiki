@@ -209,4 +209,4 @@ As you can see, the data has been correctly imported, all 1800 time and speed va
 ---
 ### **Now that we have our Simulation environment up and running! lets move on to simulating our energy consumption in our vehicle in the next chapter**
 
-Click Next target to continue
+Click [here](https://github.com/swapnilmankame1995/EV-course/wiki/Calculating-Energy-consumption%7BSoftware-simulation-in-Scilab-and-Xcos%7D---Part-2) to continue to the next part
