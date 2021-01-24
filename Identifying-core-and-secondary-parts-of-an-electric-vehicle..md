@@ -121,4 +121,4 @@ You will learn more about motors in the coming chapters, but for now, the basic 
 
 When the vehicle accelerates, the electric machine takes electrical energy from the HV battery and produces torque. This is the motor phase. When the vehicle is braking, the kinetic energy of the vehicle is used by the electric machine to produce electrical energy. This is the generator phase.
 
-**Let's learn more in-depth about Electric Motors in the next chapter. click next target to continue**
+**Let's learn more about Electric Motors in the next chapter. click next target to continue**
