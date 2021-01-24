@@ -1,3 +1,10 @@
+### ----------- Video Demonstration pending --------
+Will be updated on 25th Jan 2021
+
+So we learnt about how motors work! and how they are vital in propelling our automobile! now let's have a look at what powers those motors! Batteries!
+
+Yes, the same ones in your remote and your laptop!
+
 Like any other battery, a rechargeable lithium-ion battery is made of one or more power-generating compartments called cells. 
 
 Each cell has essentially four components: 
