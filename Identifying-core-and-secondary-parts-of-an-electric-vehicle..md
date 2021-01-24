@@ -7,7 +7,7 @@ Now that we know the different kinds of electric vehicles and all the different 
 
 **We will be focussing on Battery Electric vehicles for now and their components! more specifically only the powertrain part of an EV.**
 
->A vehicle's powertrain – the “go parts” – consists of the Motor, transmission, and drivetrain (the components that get the engine's power to the wheels and down to the ground)
+>A vehicle's powertrain – the “in simpler terms, the go parts of your vehicle” – consists of the Motor, transmission, and drivetrain (the components that get the engine's power to the wheels and down to the ground)
 
 ![Key_parts_Battery_EV.png](https://demo.pflms.com/markdown_attachments/1723/zvsQADmElVC-ZpAfRozZ_w)*Image (1)*
 
