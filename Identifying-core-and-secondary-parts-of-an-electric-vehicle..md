@@ -5,8 +5,9 @@ Now that we know the different kinds of electric vehicles and all the different 
 
 **Battery Electric Vehicles (BEVs),** compared to classic internal combustion engine (ICE) vehicles, are fairly simple and easy to operate. The simplest powertrain architecture consists of a high voltage battery, an electric motor with a power electronics controller and a single-speed gearbox. BEVs are also called pure electric vehicles, in order to distinguish them from Hybrid Electric Vehicles (HEVs), which have a hybrid powertrain (internal combustion engine plus electric motor).
 
-We will be focussing on Battery Electric vehicles for now and their components! more specifically only the powertrain part of an EV.
+**We will be focussing on Battery Electric vehicles for now and their components! more specifically only the powertrain part of an EV.**
 
+>A vehicle's powertrain – the “go parts” – consists of the Motor, transmission, and drivetrain (the components that get the engine's power to the wheels and down to the ground)
 
 ![Key_parts_Battery_EV.png](https://demo.pflms.com/markdown_attachments/1723/zvsQADmElVC-ZpAfRozZ_w)*Image (1)*
 
