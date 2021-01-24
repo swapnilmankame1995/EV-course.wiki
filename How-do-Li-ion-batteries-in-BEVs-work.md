@@ -73,7 +73,7 @@ Separators are usually made up of synthetic resins such as polyethylene (PE) and
 - The electrical current caused due to the flowing electrons then flows from the cathode through a device being powered to the Anode (Red). 
 - The separator (Black) blocks the flow of electrons inside the battery. forcing it to go through the wire connected outside. 
 
-![ezgif.com-optimize.gif](https://demo.pflms.com/markdown_attachments/1736/IsfYC-JxYAqIXM4n_MT3Jg)
+![ezgif.com-optimize.gif](https://demo.pflms.com/markdown_attachments/1736/IsfYC-JxYAqIXM4n_MT3Jg) *Image [https://www.chemtube3d.com/](ChemTube3D) ChemTube3D by Nick Greeves is licensed under a Creative Commons Attribution-Noncommercial-Share Alike 2.0 UK: England & Wales License*
 
 ### Points to remember 
 - The negative electrode and positive electrode are capable of storing lithium ions. 
